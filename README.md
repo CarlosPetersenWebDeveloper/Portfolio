@@ -201,15 +201,15 @@ Diseño y desarrollo del sistema, implementación de la lógica de negocio, gest
 
 # 🎓 Formación
 
+### Dirección de Empresas
+
+**Universidad de Costa Rica** — Actualmente cursando
+
 ### Técnico Medio en Desarrollo de Software
 
 **COVAO** — 2025
 
 Formación técnica orientada al desarrollo de software, programación, bases de datos, desarrollo web y fundamentos de sistemas.
-
-### Dirección de Empresas
-
-**Universidad de Costa Rica** — Actualmente cursando
 
 ---
 
