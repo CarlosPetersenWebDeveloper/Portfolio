@@ -86,4 +86,7 @@ Proyecto activo y en evolución.
 
 ---
 
+[→ Ver proyecto en la web](https://plazakape.com)
+---
 [← Volver al Portfolio](../README.md)
+---

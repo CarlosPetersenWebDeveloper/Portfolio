@@ -59,4 +59,7 @@ Proyecto en desarrollo / evolución.
 
 ---
 
+[→ Ver proyecto en la web](https://feeloop.kapedigital.com)
+---
 [← Volver al Portfolio](../README.md)
+---

@@ -71,6 +71,8 @@ Participé en el desarrollo de la solución web para el cliente, incluyendo:
 
 Proyecto desarrollado para cliente.
 
----
 
+[→ Ver proyecto en la web](https://beestorecr.com)
+---
 [← Volver al Portfolio](../README.md)
+---

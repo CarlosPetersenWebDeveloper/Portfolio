@@ -78,5 +78,7 @@ Participé en el diseño y desarrollo integral del sistema, incluyendo:
 Proyecto en desarrollo / evolución.
 
 ---
-
+[→ Ver proyecto en la web](https://fichakape.kapedigital.com)
+---
 [← Volver al Portfolio](../README.md)
+---
