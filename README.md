@@ -63,7 +63,7 @@ El proyecto busca ayudar a los usuarios a saber en que gastan el dinero de maner
 
 ### Tecnologías
 
-`Flutter` · `Sqlite`
+`Flutter` · `Dart` · `SQLite`
 
 ### Mi participación
 
@@ -112,7 +112,7 @@ Proyecto propio en el que participo en el diseño, desarrollo, arquitectura, des
  * Node.js
  * Consumo de APIs
  * SQL
- * PostgreeSQL
+ * PostgreSQL
 
 [Ver proyecto →](./proyectos/plazakape.md)
 
@@ -133,7 +133,6 @@ El proyecto involucró el desarrollo de una solución adaptada a las necesidades
 * Navegación orientada a comercio electrónico.
 * Diseño responsive.
 * Funcionalidades de compra.
-* [Agregar otras funcionalidades específicas].
 
 ### Mi participación
 
@@ -194,7 +193,7 @@ Diseño y desarrollo del sistema, implementación de la lógica de negocio, gest
  * Node.js
  * Consumo de APIs
  * SQL
- * PostgreeSQL
+ * PostgreSQL
 
 [Ver proyecto →](./proyectos/fichakape.md)
 
