@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'sha256-oFwnqECPm2IT85gj6hWC8gLpwb45AhGEc4+D52AFzM4='; script-src 'sha256-duFDyBvnMCOA6JYTXVCljgYkJE4DPrZgzzbI8rbpFL4='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Carlos Petersen Calderón | Desarrollador Web</title>
+<meta name="description" content="Portafolio de Carlos Petersen Calderón, desarrollador web en Costa Rica.">
+<meta property="og:title" content="Carlos Petersen Calderón | Desarrollador Web">
+<meta property="og:description" content="Proyectos, experiencia y habilidades.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carlospetersenwebdeveloper.github.io/Portfolio/">
+<meta property="og:image" content="https://carlospetersenwebdeveloper.github.io/Portfolio/assets/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carlos Petersen Calderón, desarrollador web">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#16181b;--bg2:#1c1f23;--card:#202429;--line:#31363d;--text:#e8e4dc;--muted:#a3a09a;--accent:#c2a57c;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.7 var(--sans);overflow-x:hidden}
+html[data-lang=es] [lang=en],html[data-lang=en] [lang=es]{display:none}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:10;background:rgba(22,24,27,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:600 20px var(--serif);letter-spacing:.04em}.logo b{color:var(--accent)}
+nav{display:flex;gap:28px;font-size:14px}
+nav a{color:var(--muted);position:relative;transition:color .25s}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+nav a:hover,nav a.on{color:var(--text)}nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+#langBtn{background:none;border:1px solid var(--line);color:var(--text);border-radius:4px;padding:6px 12px;font:600 12px var(--sans);letter-spacing:.08em;cursor:pointer;transition:border-color .25s}
+#langBtn:hover{border-color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
+.hero{position:relative;min-height:min(88svh,820px);display:grid;overflow:hidden;touch-action:pan-y}
+.layer{display:grid;align-items:center;padding:112px 0 92px;grid-area:1/1;min-width:0}
+.stage{width:min(1360px,100% - 48px);margin:auto}
+h1{font:500 clamp(44px,9.4vw,138px)/1.02 var(--serif);letter-spacing:-.02em;margin:22px 0 40px}
+h1 span{display:block}h1 .l2{color:var(--accent)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
+.lead{max-width:600px;color:var(--muted);font-size:18px}
+.foot .actions{margin:0}
+.blueprint{position:absolute;inset:0;z-index:2;pointer-events:none;background-color:#1b232b;background-image:linear-gradient(rgba(150,178,196,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(150,178,196,.09) 1px,transparent 1px);background-size:32px 32px;clip-path:circle(var(--r,0px) at var(--x,50%) var(--y,50%))}
+.blueprint [data-tag]{position:relative;outline:1px dashed rgba(150,178,196,.55);outline-offset:6px}
+.blueprint [data-tag]::before{content:attr(data-tag);position:absolute;right:-6px;bottom:calc(100% + 7px);font:500 11px/1 ui-monospace,Consolas,monospace;letter-spacing:0;text-transform:none;color:#a9c4d6}
+.blueprint h1 span{color:transparent;-webkit-text-stroke:1px #b9d0df}
+.blueprint .eyebrow,.blueprint .lead{color:#a9c4d6}
+.blueprint .foot{border-top:1px dashed rgba(150,178,196,.55)}
+.blueprint .btn,.blueprint .btn.primary{background:none;border:1px dashed #a9c4d6;color:#a9c4d6}
+.ring{position:absolute;z-index:3;left:0;top:0;width:calc(var(--r,0px)*2);height:calc(var(--r,0px)*2);border:1px solid var(--accent);border-radius:50%;pointer-events:none;translate:calc(var(--x,0px) - var(--r,0px)) calc(var(--y,0px) - var(--r,0px));opacity:0}
+.hero.lens .ring{opacity:.8}
+.scan{position:absolute;z-index:3;top:0;bottom:0;left:0;width:1px;background:var(--accent);pointer-events:none;opacity:0}
+.hero.scanning .scan{opacity:1}
+.hero.scanning .blueprint{clip-path:inset(0 0 0 var(--s,0px))}
+.hero.full .blueprint{clip-path:inset(0)}
+.peek{position:absolute;z-index:4;right:24px;bottom:24px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:8px 14px;font:600 12px var(--sans);cursor:pointer}
+.peek:hover{border-color:var(--accent)}
+.peek .onx,.peek[aria-pressed=true] .off{display:none}.peek[aria-pressed=true] .onx{display:inline}
+.hint{position:absolute;z-index:4;left:24px;bottom:30px;max-width:calc(100% - 210px);font:500 12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);pointer-events:none}
+.hint .touch{display:none}
+@media(hover:none){.hint .fine{display:none}.hint .touch{display:inline}}
+html[data-lang=es] .hint [lang=en],html[data-lang=en] .hint [lang=es]{display:none}
+html:not(.js) .peek,html:not(.js) .hint{display:none}
+.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{padding:13px 24px;border:1px solid var(--line);border-radius:4px;font-size:14px;font-weight:600;transition:transform .25s,background .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#17140f}.btn.primary:hover{background:#d0b58e}
+section{padding:96px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+h2{font:500 clamp(28px,4vw,40px)/1.2 var(--serif);margin-bottom:44px}
+h2 small{display:block;font:600 12px var(--sans);letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+h3{font:600 19px/1.4 var(--serif)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:border-color .3s,translate .3s}
+.card:hover{border-color:#6d604c;translate:0 -4px}
+.pad{padding:26px}.card p{color:var(--muted);font-size:15px;margin-top:10px}
+.shot{aspect-ratio:16/10;position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(140deg,#262a30,#1a1d21);border-bottom:1px solid var(--line);font:500 30px var(--serif);color:#77705f}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s ease}
+.card:hover .shot img{transform:scale(1.035)}
+.link{display:inline-block;margin-top:18px;color:var(--accent);font-size:14px;font-weight:600}
+.link span.arrow{display:inline-block;transition:transform .25s}.link:hover .arrow{transform:translateX(5px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:16px}
+.tags li{border:1px solid var(--line);border-radius:3px;padding:4px 11px;font-size:13px;color:var(--text)}
+.timeline{border-left:1px solid var(--line);list-style:none}
+.timeline li{position:relative;padding:0 0 42px 30px}.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.meta{color:var(--accent);font-size:13px;letter-spacing:.04em}.timeline p:not(.meta){color:var(--muted);max-width:720px;margin-top:6px}
+.sub{margin:56px 0 24px}
+.contact{text-align:center}.contact p{color:var(--muted);max-width:560px;margin:-24px auto 0}.contact .actions{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.ico{width:26px;height:26px;flex:none;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.panel{background:linear-gradient(170deg,#292c31,#202328 55%);border:1px solid #3a3d42;border-top:2px solid var(--accent);border-radius:8px;padding:22px 18px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.phead{display:flex;gap:14px;align-items:center;margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--line);min-height:70px}
+.phead .ico{width:46px;height:46px;padding:10px;border-radius:8px;background:rgba(194,165,124,.12)}
+.phead p{color:var(--muted);font-size:13px;line-height:1.5}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:98px;gap:10px}
+.tiles li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:8px;text-align:center;background:#1a1d21;border:1px solid var(--line);border-radius:6px;font-size:13px;line-height:1.3;transition:border-color .3s,background .3s,translate .3s}
+.tiles li:hover{border-color:var(--accent);background:#25241f;translate:0 -3px}
+.tiles b{display:grid;place-items:center;min-width:38px;height:30px;padding:0 7px;border-radius:5px;background:rgba(194,165,124,.13);color:#d8bf98;font:700 13px ui-monospace,Consolas,monospace}
+.js .panel .tiles li{opacity:0;transition:opacity .5s ease,border-color .3s,background .3s,translate .3s}
+.js .panel.in .tiles li{opacity:1}
+.js .panel.in .tiles li:nth-child(1){transition-delay:0.06s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(2){transition-delay:0.12s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(3){transition-delay:0.18s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(4){transition-delay:0.24s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(5){transition-delay:0.30s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(6){transition-delay:0.36s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(7){transition-delay:0.42s,0s,0s,0s}
+.js .panel.in .tiles li:nth-child(8){transition-delay:0.48s,0s,0s,0s}
+.soft-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.soft .ico{width:50px;height:50px;padding:11px;border-radius:50%;background:rgba(194,165,124,.12);margin-bottom:18px}
+@media(min-width:961px){.panel{display:flex;flex-direction:column}.tiles{flex:1;grid-auto-rows:minmax(98px,1fr)}}
+@media(max-width:960px){.panels{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(4,1fr)}.soft-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:601px) and (max-width:960px){.panel:nth-child(3) .tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}.soft-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.js .panel .tiles li{opacity:1}}
+@media(max-width:700px){section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+.tools{display:flex;gap:10px;align-items:center}
+#menuBtn{display:none;width:40px;height:34px;background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;place-content:center;gap:5px}
+#menuBtn i{display:block;width:18px;height:1.5px;background:var(--text);transition:transform .3s,opacity .2s}
+#menuBtn[aria-expanded=true] i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+#menuBtn[aria-expanded=true] i:nth-child(2){opacity:0}
+#menuBtn[aria-expanded=true] i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media(max-width:860px){
+nav{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px 24px 16px;background:var(--bg);border-bottom:1px solid var(--line);max-height:calc(100svh - 64px);overflow-y:auto}
+nav a{padding:13px 0;font-size:16px;border-bottom:1px solid var(--line)}nav a:last-child{border:0}nav a::after{display:none}nav a.on{color:var(--accent)}
+.js #menuBtn{display:grid}
+.js nav{visibility:hidden;opacity:0;translate:0 -8px;transition:opacity .3s,translate .3s,visibility .3s}
+.js nav.open{visibility:visible;opacity:1;translate:0 0}
+html:not(.js) nav{position:static;flex-direction:row;overflow-x:auto;gap:18px;border:0;padding:0}
+}
+.projects{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+.featured{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;border-color:#5a503f}
+.featured .shot{height:100%;min-height:340px;border-bottom:0;border-right:1px solid var(--line);font-size:46px}
+.featured .pad{padding:40px}.featured h3{font-size:34px;margin-top:14px}.featured p{font-size:16px}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:3px;padding:3px 10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.projects .link{overflow-wrap:anywhere}
+@media(max-width:960px){.projects{grid-template-columns:1fr}.featured{grid-template-columns:1fr}.featured .shot{height:auto;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.featured .pad{padding:26px}}
+.js h2.reveal>span,.js .contact h2>span{color:transparent;-webkit-text-stroke:1px #a9c4d6;transition:color .8s ease .45s,-webkit-text-stroke-color .8s ease .65s}
+.js h2.reveal.in>span,.js .contact .reveal.in h2>span{color:var(--text);-webkit-text-stroke-color:transparent}
+h2 small::after{content:"";display:block;width:48px;height:1px;background:var(--accent);margin-top:8px;order:2}
+.js h2 small::after{transform:scaleX(0);transform-origin:left;transition:transform .9s ease .3s}
+.js h2.reveal.in small::after,.js .contact .reveal.in small::after{transform:none}
+.contact h2 small::after{margin-inline:auto}
+.js .contact h2 small::after{transform-origin:center}
+.timeline{position:relative}
+.js .timeline{border-left-color:var(--line)}
+.js .timeline::after{content:"";position:absolute;left:-1.5px;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(var(--p,0));transform-origin:top}
+.js .timeline li::before{z-index:1;background:var(--bg);border:1px solid #6d604c;width:11px;height:11px;left:-6px;transition:background .3s,box-shadow .3s}
+.js .timeline li.lit::before{background:var(--accent);box-shadow:0 0 0 5px rgba(194,165,124,.16)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative}
+.steps li{position:relative}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:21px;left:54px;right:-12px;height:1px;background:var(--accent)}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--accent);border-radius:50%;color:var(--accent);font:600 16px var(--serif);margin-bottom:18px}
+.steps p{color:var(--muted);font-size:14px;margin-top:8px}
+.js .steps li{opacity:0;translate:0 14px;transition:opacity .5s,translate .5s}
+.js .steps.in li{opacity:1;translate:0 0}
+.js .steps li:not(:last-child)::after{transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.js .steps.in li:not(:last-child)::after{transform:none}
+.js .steps li:nth-child(2),.js .steps li:nth-child(2)::after{transition-delay:0.22s}
+.js .steps li:nth-child(3),.js .steps li:nth-child(3)::after{transition-delay:0.44s}
+.js .steps li:nth-child(4),.js .steps li:nth-child(4)::after{transition-delay:0.66s}
+.js .steps li:nth-child(5),.js .steps li:nth-child(5)::after{transition-delay:0.88s}
+@media(max-width:960px){.steps{grid-template-columns:1fr;gap:0}.steps li{padding:0 0 30px 66px;min-height:76px}.steps b{position:absolute;left:0;top:0;margin:0}
+.steps li:not(:last-child)::after{top:48px;bottom:4px;left:22px;right:auto;width:1px;height:auto}
+.js .steps li:not(:last-child)::after{transform:scaleY(0);transform-origin:top}.js .steps.in li:not(:last-child)::after{transform:none}}
+@media(prefers-reduced-motion:reduce){.js h2>span{color:var(--text)!important;-webkit-text-stroke:0!important}.js .steps li{opacity:1;translate:0 0}.js .steps li::after,.js h2 small::after{transform:none!important}.js .timeline::after{transform:none}}
+.case-btn{margin:18px 18px 0 0;background:none;border:1px solid #6d604c;color:var(--text);border-radius:4px;padding:9px 16px;font:600 13px var(--sans);cursor:pointer;transition:background .25s,border-color .25s}
+.case-btn:hover{background:rgba(194,165,124,.14);border-color:var(--accent)}
+html:not(.js) .case-btn{display:none}
+.case{margin:auto;width:min(680px,100% - 28px);max-height:min(86svh,820px);padding:0;overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--text);border:1px solid #4a4438;border-top:2px solid var(--accent);border-radius:8px}
+.case::backdrop{background:rgba(8,9,11,.74);backdrop-filter:blur(3px)}
+.case[open]{animation:caseIn .35s ease}
+@keyframes caseIn{from{opacity:0;transform:translateY(18px)}}
+.case-head{position:sticky;top:0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:24px 28px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+.case-head h3{font-size:28px}
+.x{flex:none;width:36px;height:36px;background:none;border:1px solid var(--line);color:var(--text);border-radius:4px;font-size:22px;line-height:1;cursor:pointer}
+.case-body{padding:6px 28px 30px}
+.case h4{margin:22px 0 6px;font:600 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.case-body p{color:#c4c0b8;font-size:15px}.case .tags{margin-top:8px}
+.feats{padding-left:18px;color:#c4c0b8;font-size:15px;display:grid;grid-template-columns:repeat(2,1fr);gap:4px 28px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:600px){.feats{grid-template-columns:1fr}.case-head,.case-body{padding-left:20px;padding-right:20px}}
+@media(min-width:601px) and (max-width:960px){.panel:not(:nth-child(3)) .tiles{grid-template-columns:repeat(5,1fr)}}
+.js .panel.in .tiles li:nth-child(9){transition-delay:.54s,0s,0s,0s}.js .panel.in .tiles li:nth-child(10){transition-delay:.6s,0s,0s,0s}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="#inicio">CP<b>.</b></a>
+<nav id="menu"><a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a><a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a><a href="#proceso"><span lang="es">Proceso</span><span lang="en">Process</span></a><a href="#habilidades"><span lang="es">Habilidades</span><span lang="en">Skills</span></a><a href="#formacion"><span lang="es">Formación</span><span lang="en">Education</span></a><a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a></nav>
+<div class="tools"><button id="langBtn" type="button">EN</button><button id="menuBtn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú / Menu"><i></i><i></i><i></i></button></div></div><div class="progress"></div></header>
+<main>
+<div class="hero" id="inicio"><div class="layer"><div class="stage">
+<p class="eyebrow" data-tag="&lt;p&gt;"><span lang="es">Desarrollador web · Estudiante de Dirección de Empresas</span><span lang="en">Web Developer · Business Administration student</span></p>
+<h1 data-tag="&lt;h1&gt;"><span class="l1">Carlos</span> <span class="l2">Petersen Calderón</span></h1>
+<div class="foot"><p class="lead" data-tag="&lt;p class=&quot;lead&quot;&gt;"><span lang="es">Desde 2024 desarrollo páginas y aplicaciones web para distintos clientes. Combino la formación técnica en software con estudios en empresas, y experiencia en soporte y docencia para explicar lo técnico con claridad.</span><span lang="en">Since 2024 I have been building websites and web apps for different clients. I combine technical software training with business studies, plus support and teaching experience that helps me explain technical topics clearly.</span></p>
+<div class="actions" data-tag="&lt;div class=&quot;actions&quot;&gt;"><a class="btn primary" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">View projects</span></a><a class="btn" href="#contacto"><span lang="es">Contactarme</span><span lang="en">Get in touch</span></a><a class="btn" href="assets/CV-Carlos-Petersen-Calderon.pdf" download><span lang="es">Descargar CV</span><span lang="en">Download résumé (Spanish)</span></a></div></div>
+</div></div>
+<button class="peek" type="button" aria-pressed="false"><span class="off"><span lang="es">Ver estructura</span><span lang="en">View structure</span></span><span class="onx"><span lang="es">Ver diseño</span><span lang="en">View design</span></span></button>
+<p class="hint"><span class="fine"><span lang="es">Pasá el cursor y descubrí cómo está construido</span><span lang="en">Move your cursor to see how it is built</span></span><span class="touch"><span lang="es">Tocá y arrastrá para ver cómo está construido</span><span lang="en">Touch and drag to see how it is built</span></span></p></div>
+<section id="proyectos" class="alt"><div class="wrap"><h2 class="reveal"><small><span lang="es">Portafolio</span><span lang="en">Portfolio</span></small><span lang="es">Proyectos destacados</span><span lang="en">Featured projects</span></h2><div class="projects"><article class="card reveal featured"><div class="shot"><span aria-hidden="true">PlazaKape</span><img src="assets/plazakape.png" alt="PlazaKape" loading="lazy"></div><div class="pad"><span class="badge"><span lang="es">Proyecto principal</span><span lang="en">Featured project</span></span><h3>PlazaKape</h3><p><span lang="es">Plataforma web para digitalizar comercios locales: sitios individuales, catálogos, perfiles empresariales y herramientas de administración.</span><span lang="en">Web platform that brings local businesses online: individual sites, catalogs, business profiles and management tools.</span></p><button class="case-btn" type="button" data-case="case-plazakape"><span lang="es">Ver caso de estudio</span><span lang="en">View case study</span></button> <a class="link" href="https://plazakape.com" target="_blank" rel="noopener noreferrer">plazakape.com <span class="arrow">→</span></a></div></article><article class="card reveal"><div class="shot"><span aria-hidden="true">FichaKape</span><img src="assets/fichakape.png" alt="FichaKape" loading="lazy"></div><div class="pad"><h3>FichaKape</h3><p><span lang="es">Sistema de gestión y cotización de recetas para panaderías y restaurantes: ingredientes, costos y cotizaciones.</span><span lang="en">Recipe management and quoting system for bakeries and restaurants: ingredients, costs and quotes.</span></p><button class="case-btn" type="button" data-case="case-fichakape"><span lang="es">Ver caso de estudio</span><span lang="en">View case study</span></button> <a class="link" href="https://fichakape.kapedigital.com" target="_blank" rel="noopener noreferrer">fichakape.kapedigital.com <span class="arrow">→</span></a></div></article><article class="card reveal"><div class="shot"><span aria-hidden="true">BeestoreCR</span><img src="assets/beestorecr.png" alt="BeestoreCR" loading="lazy"></div><div class="pad"><h3>BeestoreCR</h3><p><span lang="es">Tienda en línea desarrollada para un cliente, con funciones de gestión y comercialización de productos.</span><span lang="en">Online store built for a client, with product management and sales features.</span></p><button class="case-btn" type="button" data-case="case-beestorecr"><span lang="es">Ver caso de estudio</span><span lang="en">View case study</span></button> <a class="link" href="https://beestorecr.com" target="_blank" rel="noopener noreferrer">beestorecr.com <span class="arrow">→</span></a></div></article><article class="card reveal"><div class="shot"><span aria-hidden="true">FeeLoop</span><img src="assets/feeloop.png" alt="FeeLoop" loading="lazy"></div><div class="pad"><h3>FeeLoop</h3><p><span lang="es">Aplicación nativa para Android para ordenar y gestionar las finanzas personales.</span><span lang="en">Native Android app to organize and manage personal finances.</span></p><button class="case-btn" type="button" data-case="case-feeloop"><span lang="es">Ver caso de estudio</span><span lang="en">View case study</span></button> <a class="link" href="https://feeloop.kapedigital.com" target="_blank" rel="noopener noreferrer">feeloop.kapedigital.com <span class="arrow">→</span></a></div></article></div></div></section>
+<section id="experiencia"><div class="wrap"><h2 class="reveal"><small><span lang="es">Trayectoria</span><span lang="en">Background</span></small><span lang="es">Experiencia</span><span lang="en">Experience</span></h2><ol class="timeline"><li class="reveal"><p class="meta"><span lang="es">2024 – Actualidad</span><span lang="en">2024 – Present</span></p><h3><span lang="es">Desarrollador web independiente</span><span lang="en">Freelance Web Developer</span></h3><p><span lang="es">Soluciones web para clientes durante todo el ciclo: requerimientos, diseño de interfaces, bases de datos, frontend y backend, integración de APIs, despliegue y mantenimiento.</span><span lang="en">Web solutions for clients across the full cycle: requirements, interface design, database modeling, frontend and backend, API integration, deployment and maintenance.</span></p></li><li class="reveal"><p class="meta">2026 · <span lang="es">15 días</span><span lang="en">15 days</span></p><h3><span lang="es">Profesor sustituto, curso de Excel</span><span lang="en">Substitute Teacher, Excel course</span></h3><p>COVAO Diurno</p><p><span lang="es">Clases de Excel a estudiantes, desarrollando habilidades de comunicación y enseñanza de herramientas digitales.</span><span lang="en">Taught Excel to students, strengthening communication skills and the teaching of digital tools.</span></p></li><li class="reveal"><p class="meta">2025</p><h3><span lang="es">Pasante de soporte de TI / técnico junior</span><span lang="en">IT Support Intern / Junior Tech</span></h3><p>Edwards Lifesciences</p><p><span lang="es">Atención al cliente interno, mantenimiento de equipos, resolución de incidentes y soporte a usuarios en el entorno corporativo.</span><span lang="en">Internal customer service, equipment maintenance, incident resolution and user support in a corporate environment.</span></p></li></ol></div></section>
+<section id="proceso" class="alt"><div class="wrap"><h2 class="reveal"><small><span lang="es">Proceso</span><span lang="en">Process</span></small><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h2><ol class="steps reveal"><li><b aria-hidden="true">1</b><h3><span lang="es">Requerimientos</span><span lang="en">Requirements</span></h3><p><span lang="es">Levanto lo que el proyecto necesita antes de construirlo.</span><span lang="en">I gather what the project needs before building it.</span></p></li><li><b aria-hidden="true">2</b><h3><span lang="es">Diseño</span><span lang="en">Design</span></h3><p><span lang="es">Diseño las interfaces y modelo la base de datos.</span><span lang="en">I design the interfaces and model the database.</span></p></li><li><b aria-hidden="true">3</b><h3><span lang="es">Desarrollo</span><span lang="en">Development</span></h3><p><span lang="es">Construyo el frontend y el backend, e integro las APIs.</span><span lang="en">I build the frontend and backend and integrate APIs.</span></p></li><li><b aria-hidden="true">4</b><h3><span lang="es">Despliegue</span><span lang="en">Deployment</span></h3><p><span lang="es">Pongo la solución en funcionamiento en su entorno.</span><span lang="en">I deploy the solution to its environment.</span></p></li><li><b aria-hidden="true">5</b><h3><span lang="es">Mantenimiento</span><span lang="en">Maintenance</span></h3><p><span lang="es">Doy mantenimiento a la solución después de publicarla.</span><span lang="en">I maintain the solution after launch.</span></p></li></ol></div></section>
+<section id="habilidades"><div class="wrap"><h2 class="reveal"><small><span lang="es">Competencias</span><span lang="en">Toolkit</span></small><span lang="es">Habilidades técnicas</span><span lang="en">Technical skills</span></h2><div class="panels"><article class="panel reveal"><div class="phead"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 13l-2 2 2 2M14 13l2 2-2 2"/></svg><div><h3><span lang="es">Frontend y móvil</span><span lang="en">Frontend and mobile</span></h3><p><span lang="es">Interfaces web y apps</span><span lang="en">Web interfaces and apps</span></p></div></div><ul class="tiles"><li><b aria-hidden="true">&lt;&gt;</b><span>HTML</span></li><li><b aria-hidden="true">{ }</b><span>CSS</span></li><li><b aria-hidden="true">JS</b><span>JavaScript</span></li><li><b aria-hidden="true">TS</b><span>TypeScript</span></li><li><b aria-hidden="true">B</b><span>Bootstrap</span></li><li><b aria-hidden="true">Re</b><span>React</span></li><li><b aria-hidden="true">↔</b><span><span lang="es">Diseño responsivo</span><span lang="en">Responsive design</span></span></li><li><b aria-hidden="true">Fl</b><span>Flutter</span></li><li><b aria-hidden="true">Nx</b><span>Next.js</span></li><li><b aria-hidden="true">Dt</b><span>Dart</span></li></ul></article><article class="panel reveal"><div class="phead"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></svg><div><h3><span lang="es">Backend y datos</span><span lang="en">Backend and data</span></h3><p><span lang="es">Lógica, APIs y bases de datos</span><span lang="en">Logic, APIs and databases</span></p></div></div><ul class="tiles"><li><b aria-hidden="true">No</b><span>Node.js</span></li><li><b aria-hidden="true">PHP</b><span>PHP</span></li><li><b aria-hidden="true">Jv</b><span>Java</span></li><li><b aria-hidden="true">C#</b><span>C# (ASP.NET)</span></li><li><b aria-hidden="true">SQL</b><span>SQL</span></li><li><b aria-hidden="true">Pg</b><span>PostgreSQL</span></li><li><b aria-hidden="true">[ ]</b><span>JSON</span></li><li><b aria-hidden="true">API</b><span>REST APIs</span></li><li><b aria-hidden="true">My</b><span>MySQL</span></li><li><b aria-hidden="true">Lt</b><span>SQLite</span></li></ul></article><article class="panel reveal"><div class="phead"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg><div><h3><span lang="es">Infraestructura</span><span lang="en">Infrastructure</span></h3><p><span lang="es">Despliegue y herramientas</span><span lang="en">Deployment and tooling</span></p></div></div><ul class="tiles"><li><b aria-hidden="true">↑</b><span>Deployment</span></li><li><b aria-hidden="true">⚙</b><span><span lang="es">Servidores desde cero</span><span lang="en">Server setup from scratch</span></span></li><li><b aria-hidden="true">rwx</b><span><span lang="es">Permisos de archivos</span><span lang="en">File permissions</span></span></li><li><b aria-hidden="true">FW</b><span>Firewall</span></li><li><b aria-hidden="true">&gt;_</b><span>Linux</span></li><li><b aria-hidden="true">Git</b><span>Git / GitHub</span></li></ul></article></div></div></section>
+<section id="softskills" class="alt"><div class="wrap"><h2 class="reveal"><small><span lang="es">Perfil personal</span><span lang="en">Personal strengths</span></small><span lang="es">Habilidades blandas</span><span lang="en">Soft skills</span></h2><div class="soft-grid"><article class="card soft pad reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg><h3><span lang="es">Comunicación clara</span><span lang="en">Clear communication</span></h3><p><span lang="es">Explico temas técnicos de forma sencilla, una habilidad reforzada al impartir clases de Excel.</span><span lang="en">I explain technical topics in simple terms, a skill strengthened by teaching Excel classes.</span></p></article><article class="card soft pad reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h3><span lang="es">Resolución de problemas</span><span lang="en">Problem solving</span></h3><p><span lang="es">He participado en la resolución de incidentes técnicos y en el soporte a usuarios en un entorno corporativo.</span><span lang="en">I have helped resolve technical incidents and supported users in a corporate environment.</span></p></article><article class="card soft pad reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3 3 0 0 1 0 5.6M18 14.5c1.8.9 3 2.9 3 5.5"/></svg><h3><span lang="es">Trabajo en equipo y servicio</span><span lang="en">Teamwork and service</span></h3><p><span lang="es">Brindé atención al cliente interno dentro del departamento de TI de Edwards Lifesciences.</span><span lang="en">I provided internal customer service within the IT department at Edwards Lifesciences.</span></p></article><article class="card soft pad reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h3><span lang="es">Autonomía y organización</span><span lang="en">Autonomy and organization</span></h3><p><span lang="es">Como desarrollador independiente, participo en todo el ciclo: desde los requerimientos hasta el mantenimiento.</span><span lang="en">As a freelance developer, I work across the full cycle, from requirements to maintenance.</span></p></article></div></div></section>
+<section id="formacion"><div class="wrap"><h2 class="reveal"><small><span lang="es">Estudios</span><span lang="en">Studies</span></small><span lang="es">Formación</span><span lang="en">Education</span></h2><div class="grid two">
+<div class="card pad reveal"><p class="meta"><span lang="es">En curso · II semestre 2026</span><span lang="en">In progress · 2nd semester 2026</span></p><h3><span lang="es">Dirección de Empresas</span><span lang="en">Business Administration</span></h3><p><span lang="es">Universidad de Costa Rica, Recinto de Paraíso · Primer año</span><span lang="en">University of Costa Rica, Paraíso Campus · First year</span></p></div>
+<div class="card pad reveal"><p class="meta"><span lang="es">Graduado · 2025</span><span lang="en">Graduated · 2025</span></p><h3><span lang="es">Técnico Medio en Desarrollo de Software</span><span lang="en">Technical Degree in Software Development</span></h3><p>COVAO</p></div></div>
+<div class="grid two sub"><div class="card pad reveal"><h3><span lang="es">Certificaciones</span><span lang="en">Certifications</span></h3><ul class="tags"><li>Cisco IT Essentials</li><li>CCNA Routing and Switching (CCNA 1)</li><li>NDG Linux Essentials</li><li>Introduction to IoT</li></ul></div>
+<div class="card pad reveal"><h3><span lang="es">Idiomas</span><span lang="en">Languages</span></h3><ul class="tags"><li><span lang="es">Español: nativo</span><span lang="en">Spanish: native</span></li><li><span lang="es">Inglés: B2</span><span lang="en">English: B2</span></li></ul></div></div></div></section>
+<section id="contacto" class="contact alt"><div class="wrap reveal"><h2><small><span lang="es">Contacto</span><span lang="en">Contact</span></small><span lang="es">Conversemos</span><span lang="en">Let’s talk</span></h2>
+<p><span lang="es">Disponible para oportunidades laborales y proyectos web.</span><span lang="en">Open to job opportunities and web projects.</span></p>
+<div class="actions"><a class="btn primary" data-mail href="#contacto"><span lang="es">Enviar correo</span><span lang="en">Send email</span></a><a class="btn" data-wa href="#contacto" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn" href="https://github.com/CarlosPetersenWebDeveloper" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn" href="assets/CV-Carlos-Petersen-Calderon.pdf" download><span lang="es">Descargar CV</span><span lang="en">Download résumé (Spanish)</span></a></div></div></section>
+</main>
+<dialog class="case" id="case-plazakape" aria-labelledby="t-plazakape"><div class="case-head"><div><p class="meta"><span lang="es">Plataforma web / SaaS · Proyecto propio</span><span lang="en">Web platform / SaaS · Own product</span></p><h3 id="t-plazakape">PlazaKape</h3></div><button class="x" type="button" aria-label="Cerrar / Close">×</button></div>
+<div class="case-body"><h4><span lang="es">Objetivo</span><span lang="en">Goal</span></h4><p><span lang="es">Facilitar que los comercios locales establezcan y administren su presencia en internet sin desarrollar una plataforma desde cero.</span><span lang="en">Help local businesses build and manage their online presence without developing a platform from scratch.</span></p><h4><span lang="es">Mi participación</span><span lang="en">My role</span></h4><p><span lang="es">Proyecto propio en el que participo en el desarrollo integral: arquitectura, interfaces, frontend, backend, base de datos y APIs, panel de administración, dominios y subdominios, despliegue, mantenimiento y evolución del producto.</span><span lang="en">My own project, where I take part in end-to-end development: architecture, interfaces, frontend, backend, database and APIs, admin panel, domains and subdomains, deployment, maintenance and ongoing product work.</span></p><h4><span lang="es">Funciones clave</span><span lang="en">Key features</span></h4><ul class="feats"><li><span lang="es">Sitio independiente para cada negocio</span><span lang="en">Separate site for each business</span></li><li><span lang="es">Catálogos y gestión de productos</span><span lang="en">Digital catalogs and product management</span></li><li><span lang="es">Pedidos por WhatsApp</span><span lang="en">Orders via WhatsApp</span></li><li><span lang="es">Panel de administración y métricas de visitas</span><span lang="en">Admin panel and visit metrics</span></li><li><span lang="es">Configuración SEO y diseño responsivo</span><span lang="en">SEO settings and responsive design</span></li><li><span lang="es">Dominios propios y subdominios</span><span lang="en">Custom domains and subdomains</span></li></ul><h4><span lang="es">Tecnologías</span><span lang="en">Tech stack</span></h4><ul class="tags"><li>TypeScript</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>REST APIs</li><li>PostgreSQL</li><li>SQL</li></ul><h4><span lang="es">Estado</span><span lang="en">Status</span></h4><p><span lang="es">Activo y en evolución</span><span lang="en">Active and evolving</span></p><a class="link" href="https://plazakape.com" target="_blank" rel="noopener noreferrer">plazakape.com <span class="arrow">→</span></a></div></dialog>
+<dialog class="case" id="case-fichakape" aria-labelledby="t-fichakape"><div class="case-head"><div><p class="meta"><span lang="es">Sistema de gestión / Aplicación web</span><span lang="en">Management system / Web app</span></p><h3 id="t-fichakape">FichaKape</h3></div><button class="x" type="button" aria-label="Cerrar / Close">×</button></div>
+<div class="case-body"><h4><span lang="es">Objetivo</span><span lang="en">Goal</span></h4><p><span lang="es">Facilitar la gestión de recetas y costos de producción, para que panaderías y restaurantes centralicen su información y coticen según ingredientes y cantidades.</span><span lang="en">Simplify recipe and production cost management so bakeries and restaurants can centralize data and quote based on ingredients and quantities.</span></p><h4><span lang="es">Mi participación</span><span lang="en">My role</span></h4><p><span lang="es">Participé en el desarrollo integral: arquitectura, interfaz, frontend, backend, lógica de negocio, modelado de datos, integración con la base de datos y funciones de gestión y cotización.</span><span lang="en">I took part in end-to-end design and development: architecture, interface, frontend, backend, business logic, data modeling, database integration and the management and quoting features.</span></p><h4><span lang="es">Funciones clave</span><span lang="en">Key features</span></h4><ul class="feats"><li><span lang="es">Gestión de recetas e ingredientes</span><span lang="en">Recipe and ingredient management</span></li><li><span lang="es">Registro de costos y cantidades</span><span lang="en">Cost and quantity records</span></li><li><span lang="es">Cálculo de costos por receta</span><span lang="en">Recipe cost calculation</span></li><li><span lang="es">Cotización de productos</span><span lang="en">Product quotes</span></li><li><span lang="es">Consulta desde una interfaz web</span><span lang="en">Web-based lookup and administration</span></li></ul><h4><span lang="es">Tecnologías</span><span lang="en">Tech stack</span></h4><ul class="tags"><li>TypeScript</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>REST APIs</li><li>PostgreSQL</li><li>SQL</li></ul><h4><span lang="es">Estado</span><span lang="en">Status</span></h4><p><span lang="es">En desarrollo y evolución</span><span lang="en">In development and evolving</span></p><a class="link" href="https://fichakape.kapedigital.com" target="_blank" rel="noopener noreferrer">fichakape.kapedigital.com <span class="arrow">→</span></a></div></dialog>
+<dialog class="case" id="case-beestorecr" aria-labelledby="t-beestorecr"><div class="case-head"><div><p class="meta"><span lang="es">E-commerce / Aplicación web · Para cliente</span><span lang="en">E-commerce / Web app · Client work</span></p><h3 id="t-beestorecr">BeestoreCR</h3></div><button class="x" type="button" aria-label="Cerrar / Close">×</button></div>
+<div class="case-body"><h4><span lang="es">Objetivo</span><span lang="en">Goal</span></h4><p><span lang="es">Dar al cliente una tienda en línea para presentar sus productos y facilitar la compra.</span><span lang="en">Give the client an online store to showcase products and make buying easier.</span></p><h4><span lang="es">Mi participación</span><span lang="en">My role</span></h4><p><span lang="es">Participé en el análisis de requerimientos, diseño de la interfaz, frontend, funciones de comercio electrónico, lógica del sistema, integración con la base de datos y adaptación a las necesidades del cliente.</span><span lang="en">I took part in requirements analysis, interface design, frontend, e-commerce features, system logic, database integration and tailoring to the client’s needs.</span></p><h4><span lang="es">Funciones clave</span><span lang="en">Key features</span></h4><ul class="feats"><li><span lang="es">Catálogo y gestión de productos</span><span lang="en">Product catalog and management</span></li><li><span lang="es">Información detallada de productos</span><span lang="en">Product information pages</span></li><li><span lang="es">Funciones de compra</span><span lang="en">Purchase features</span></li><li><span lang="es">Diseño responsivo</span><span lang="en">Responsive design</span></li><li><span lang="es">Información gestionada en base de datos</span><span lang="en">Database-backed data management</span></li></ul><h4><span lang="es">Tecnologías</span><span lang="en">Tech stack</span></h4><ul class="tags"><li>React</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>SQL</li></ul><h4><span lang="es">Estado</span><span lang="en">Status</span></h4><p><span lang="es">Desarrollado para cliente</span><span lang="en">Built for a client</span></p><a class="link" href="https://beestorecr.com" target="_blank" rel="noopener noreferrer">beestorecr.com <span class="arrow">→</span></a></div></dialog>
+<dialog class="case" id="case-feeloop" aria-labelledby="t-feeloop"><div class="case-head"><div><p class="meta"><span lang="es">Aplicación móvil</span><span lang="en">Mobile app</span></p><h3 id="t-feeloop">FeeLoop</h3></div><button class="x" type="button" aria-label="Cerrar / Close">×</button></div>
+<div class="case-body"><h4><span lang="es">Objetivo</span><span lang="en">Goal</span></h4><p><span lang="es">Promover una administración financiera más consciente con una herramienta sencilla para registrar, consultar y analizar movimientos.</span><span lang="en">Encourage more mindful money management with a simple tool to record, review and analyze transactions.</span></p><h4><span lang="es">Mi participación</span><span lang="en">My role</span></h4><p><span lang="es">Participé en el diseño y desarrollo integral: estructura de la aplicación, interfaz, modelado de datos, base de datos local, funciones principales y arquitectura del proyecto.</span><span lang="en">I took part in end-to-end design and development: app structure, interface, data modeling, local database, core features and project architecture.</span></p><h4><span lang="es">Funciones clave</span><span lang="en">Key features</span></h4><ul class="feats"><li><span lang="es">Registro y organización de ingresos y gastos</span><span lang="en">Income and expense tracking</span></li><li><span lang="es">Historial de transacciones</span><span lang="en">Transaction history</span></li><li><span lang="es">Gestión de finanzas personales</span><span lang="en">Personal finance management</span></li><li><span lang="es">Almacenamiento local de datos</span><span lang="en">Local data storage</span></li><li><span lang="es">Estructura preparada para nuevas funciones</span><span lang="en">Structure ready for future features</span></li></ul><h4><span lang="es">Tecnologías</span><span lang="en">Tech stack</span></h4><ul class="tags"><li>Flutter</li><li>Dart</li><li>SQLite</li></ul><h4><span lang="es">Estado</span><span lang="en">Status</span></h4><p><span lang="es">En desarrollo y evolución</span><span lang="en">In development and evolving</span></p><a class="link" href="https://feeloop.kapedigital.com" target="_blank" rel="noopener noreferrer">feeloop.kapedigital.com <span class="arrow">→</span></a></div></dialog>
+<footer><div class="wrap">© 2026 Carlos Petersen Calderón. <span lang="es">Todos los derechos reservados.</span><span lang="en">All rights reserved.</span></div></footer>
+<script>
+(function(){
+"use strict";
+var root=document.documentElement,btn=document.getElementById("langBtn");
+function setLang(l){root.dataset.lang=l;root.lang=l;btn.textContent=l==="es"?"EN":"ES";
+btn.setAttribute("aria-label",l==="es"?"Switch to English":"Cambiar a español");
+try{localStorage.setItem("lang",l)}catch(e){}}
+var saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+var q=new URLSearchParams(location.search).get("lang");
+setLang(q==="en"||q==="es"?q:(saved==="en"?"en":"es"));
+btn.addEventListener("click",function(){setLang(root.dataset.lang==="es"?"en":"es")});
+/* Contacto armado en el navegador para dificultar el rastreo automático */
+var mail=["carlos.petersen.calderon29","gmail.com"].join("@"),wa="https://wa.me/"+["506","8963","8370"].join("");
+document.querySelectorAll("[data-mail]").forEach(function(a){a.href="mailto:"+mail});
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa});
+document.querySelectorAll(".shot img").forEach(function(i){
+function drop(){i.remove()}
+if(i.complete&&!i.naturalWidth)drop();else i.addEventListener("error",drop)});
+var els=document.querySelectorAll(".reveal");
+if("IntersectionObserver" in window){
+root.classList.add("js");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+els.forEach(function(el){io.observe(el)});
+var links=document.querySelectorAll("nav a");
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle("on",a.hash==="#"+e.target.id)})})},{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section").forEach(function(s){so.observe(s)});
+}
+/* Inicio en dos capas: el plano es una copia exacta del diseño */
+(function(){
+var hero=document.querySelector(".hero"),peek=document.querySelector(".peek");
+var bp=hero.querySelector(".layer").cloneNode(true);
+bp.className="layer blueprint";bp.setAttribute("aria-hidden","true");bp.inert=true;
+var ring=document.createElement("div"),scan=document.createElement("div");
+ring.className="ring";scan.className="scan";ring.setAttribute("aria-hidden","true");scan.setAttribute("aria-hidden","true");
+hero.append(bp,ring,scan);
+var calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var x=0,y=0,tx=0,ty=0,r=0,tr=0,raf=0,intro=false;
+function set(n,v){hero.style.setProperty(n,v+"px")}
+function frame(){
+var k=calm?1:.18;x+=(tx-x)*k;y+=(ty-y)*k;r+=(tr-r)*k;set("--x",x);set("--y",y);set("--r",r);
+raf=Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)>.5?requestAnimationFrame(frame):0}
+function go(){if(!raf)raf=requestAnimationFrame(frame)}
+function endIntro(){intro=false;hero.classList.remove("scanning")}
+function move(e){
+if(e.target.closest(".peek,a")){leave();return}
+if(intro)endIntro();
+var b=hero.getBoundingClientRect();tx=e.clientX-b.left;ty=e.clientY-b.top;
+if(!tr&&r<1){x=tx;y=ty}
+tr=Math.min(170,innerWidth*.28);hero.classList.add("lens");go()}
+function leave(){tr=0;hero.classList.remove("lens");go()}
+hero.addEventListener("pointermove",move);hero.addEventListener("pointerdown",move);
+["pointerleave","pointercancel"].forEach(function(n){hero.addEventListener(n,leave)});
+hero.addEventListener("pointerup",function(e){if(e.pointerType!=="mouse")leave()});
+peek.addEventListener("click",function(){endIntro();var on=hero.classList.toggle("full");peek.setAttribute("aria-pressed",String(on))});
+if(!calm){
+intro=true;hero.classList.add("scanning");var t0=null;
+requestAnimationFrame(function step(now){
+if(!intro)return;if(t0===null)t0=now;
+var p=Math.min(1,Math.max(0,(now-t0-500)/1600)),q=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2,w=q*hero.clientWidth;
+set("--s",w);scan.style.transform="translateX("+w+"px)";
+if(p<1)requestAnimationFrame(step);else endIntro()})}
+})();
+/* Menú en pantallas pequeñas */
+(function(){
+var b=document.getElementById("menuBtn"),m=document.getElementById("menu");
+function open(v){m.classList.toggle("open",v);b.setAttribute("aria-expanded",String(v))}
+b.addEventListener("click",function(){open(!m.classList.contains("open"))});
+m.addEventListener("click",function(e){if(e.target.closest("a"))open(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){open(false);b.focus()}});
+document.addEventListener("click",function(e){if(!e.target.closest("header"))open(false)});
+})();
+/* Línea de experiencia que avanza con el desplazamiento */
+(function(){
+var tl=document.querySelector(".timeline"),items=tl.querySelectorAll("li");
+function draw(){
+var b=tl.getBoundingClientRect(),end=root.scrollHeight-innerHeight-scrollY<4;
+var h=end?b.height:Math.max(0,Math.min(b.height,innerHeight*.7-b.top));
+tl.style.setProperty("--p",b.height?h/b.height:0);
+items.forEach(function(li){li.classList.toggle("lit",h>=li.offsetTop+14)})}
+addEventListener("scroll",draw,{passive:true});addEventListener("resize",draw);btn.addEventListener("click",draw);draw();
+})();
+/* Casos de estudio */
+document.querySelectorAll("[data-case]").forEach(function(b){
+var d=document.getElementById(b.dataset.case);
+b.addEventListener("click",function(){d.showModal();d.scrollTop=0})});
+document.querySelectorAll("dialog.case").forEach(function(d){
+d.querySelector(".x").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()})});
+var bar=document.querySelector(".progress");
+addEventListener("scroll",function(){var m=root.scrollHeight-innerHeight;bar.style.transform="scaleX("+(m>0?scrollY/m:0)+")"},{passive:true});
+})();
+</script>
+</body>
+</html>
