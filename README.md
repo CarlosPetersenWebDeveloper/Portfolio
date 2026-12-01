@@ -49,6 +49,7 @@ Portfolio/
 │
 ├── .nojekyll
 ├── LICENSE
+├── README.md
 ├── index.html
 │
 └── proyectos/
